@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrack // Exchange Ledger</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header>
+            <div class="logo">FIN_TRACK // EXCHANGE_LEDGER</div>
+            <div class="system-status">LOCAL_BUFFER_ACTIVE</div>
+        </header>
+
+        <main class="dashboard-grid">
+            <section class="calc-panel">
+                <div class="input-group">
+                    <label>Amount</label>
+                    <input type="number" id="amount-input" value="1000" placeholder="0.00">
+                </div>
+
+                <div class="currency-row">
+                    <div class="input-group">
+                        <label>From</label>
+                        <select id="from-currency">
+                            <option value="MYR">MYR (RM)</option>
+                            <option value="USD">USD ($)</option>
+                            <option value="EUR">EUR (€)</option>
+                            <option value="SGD">SGD ($)</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>To</label>
+                        <select id="to-currency">
+                            <option value="USD" selected>USD ($)</option>
+                            <option value="MYR">MYR (RM)</option>
+                            <option value="EUR">EUR (€)</option>
+                            <option value="SGD">SGD ($)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="result-display">
+                    <span class="label">CONVERTED VALUE</span>
+                    <div id="conversion-result">0.00 USD</div>
+                </div>
+
+                <button id="log-btn" class="action-btn">COMMIT TO LEDGER</button>
+            </section>
+
+            <section class="ledger-panel">
+                <h3>TRANSACTION RECORD DATA</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>Original</th>
+                                <th>Exchanged</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ledger-body">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
